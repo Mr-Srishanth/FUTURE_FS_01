@@ -42,3 +42,51 @@ const navObserver = new IntersectionObserver(
 );
 
 sections.forEach((section) => navObserver.observe(section));
+
+// 4. Certificate viewer: clicking a certification opens a modal
+//    with the certificate image and a short description.
+//    The details live in data-* attributes on each button in index.html.
+const modal = document.getElementById("cert-modal");
+const modalImg = document.getElementById("modal-img");
+const modalTitle = document.getElementById("modal-title");
+const modalDate = document.getElementById("modal-date");
+const modalDesc = document.getElementById("modal-desc");
+
+function openCertModal(button) {
+  modalTitle.textContent = button.dataset.title;
+  modalDate.textContent = button.dataset.date;
+  modalDesc.textContent = button.dataset.desc;
+
+  if (button.dataset.img) {
+    modalImg.src = button.dataset.img;
+    modalImg.alt = button.dataset.title + " certificate";
+    modalImg.style.display = "block";
+  } else {
+    modalImg.removeAttribute("src");
+    modalImg.style.display = "none";
+  }
+
+  modal.hidden = false;
+  document.body.style.overflow = "hidden"; // stop background scrolling
+}
+
+function closeCertModal() {
+  modal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+document.querySelectorAll(".cert-item").forEach((button) => {
+  button.addEventListener("click", () => openCertModal(button));
+});
+
+document.getElementById("modal-close").addEventListener("click", closeCertModal);
+
+// Close when clicking the dark backdrop (but not the card itself)
+modal.addEventListener("click", (event) => {
+  if (event.target === modal) closeCertModal();
+});
+
+// Close with the Escape key
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !modal.hidden) closeCertModal();
+});

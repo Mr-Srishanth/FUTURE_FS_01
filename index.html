@@ -146,26 +146,57 @@
       <h2><span class="section-number">04</span> Certifications</h2>
       <ul class="cert-list">
         <li>
-          <span class="cert-name">Generative AI &amp; Antigravity Workshop — SmartBridge</span>
-          <span class="cert-date">Dec 2026</span>
+          <button class="cert-item" type="button"
+            data-title="Generative AI &amp; Antigravity Workshop — SmartBridge"
+            data-date="December 2026"
+            data-img="certificates/smartbridge-generative-ai.jpg"
+            data-desc="A hands-on workshop on Generative AI and Google Antigravity, held from 27 to 29 July 2026. It covered building applications with modern AI tools and agentic development workflows. Certificate ID: WS-GAI-2026-3024.">
+            <span class="cert-name">Generative AI &amp; Antigravity Workshop — SmartBridge</span>
+            <span class="cert-date">Dec 2026</span>
+          </button>
         </li>
         <li>
-          <span class="cert-name">The Joy of Computing using Python — NPTEL (82%)</span>
-          <span class="cert-date">Nov 2026</span>
+          <button class="cert-item" type="button"
+            data-title="The Joy of Computing using Python — NPTEL"
+            data-date="November 2026"
+            data-img=""
+            data-desc="NPTEL online certification course on Python programming and computational thinking, completed with a score of 82%. Covered Python fundamentals, problem solving, and building small applications step by step.">
+            <span class="cert-name">The Joy of Computing using Python — NPTEL (82%)</span>
+            <span class="cert-date">Nov 2026</span>
+          </button>
         </li>
         <li>
-          <span class="cert-name">VISTERA 2026 Hackathon</span>
-          <span class="cert-date">Oct 2026</span>
+          <button class="cert-item" type="button"
+            data-title="VISTERA 2026 Hackathon"
+            data-date="October 2026"
+            data-img="certificates/vistera-2026.jpg"
+            data-desc="Hackathon at TKR College of Engineering and Technology. Competed with TEAM MARVEL and built SkillNova AI, an AI career-intelligence platform that helps students find skill gaps and prepare for careers.">
+            <span class="cert-name">VISTERA 2026 Hackathon</span>
+            <span class="cert-date">Oct 2026</span>
+          </button>
         </li>
         <li>
-          <span class="cert-name">HackVerse-2K26</span>
-          <span class="cert-date">Aug 2026</span>
+          <button class="cert-item" type="button"
+            data-title="HackVerse-2K26"
+            data-date="August 2026"
+            data-img="certificates/hackverse-2k26.jpg"
+            data-desc="Hackathon participation in August 2026 — designing, building, and presenting a working product with a team under time pressure.">
+            <span class="cert-name">HackVerse-2K26</span>
+            <span class="cert-date">Aug 2026</span>
+          </button>
         </li>
         <li>
-          <span class="cert-name">VHACK 2.0</span>
-          <span class="cert-date">Feb 2026</span>
+          <button class="cert-item" type="button"
+            data-title="VHACK 2.0"
+            data-date="February 2026"
+            data-img="certificates/vhack-2.jpg"
+            data-desc="Hackathon participation in February 2026 — building and presenting a project with a team, and learning how to turn an idea into a working demo.">
+            <span class="cert-name">VHACK 2.0</span>
+            <span class="cert-date">Feb 2026</span>
+          </button>
         </li>
       </ul>
+      <p class="cert-hint">Click a certification to view the certificate.</p>
     </section>
 
     <!-- ===== 05 Contact ===== -->
@@ -202,6 +233,17 @@
     <p>© <span id="year">2026</span> Arrabola Srishanth · Hyderabad, Telangana</p>
     <p class="footer-note">Built with HTML, CSS &amp; JavaScript.</p>
   </footer>
+
+  <!-- Certificate viewer (modal) -->
+  <div class="modal-overlay" id="cert-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close">×</button>
+      <img class="modal-img" id="modal-img" src="" alt="Certificate">
+      <h3 id="modal-title"></h3>
+      <p class="modal-date" id="modal-date"></p>
+      <p class="modal-desc" id="modal-desc"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

@@ -17,7 +17,8 @@ Deployed with GitHub Pages from this repository.
 - Skills grouped by category (Languages, Frontend, Backend & Data, Tools)
 - Projects showcase — SkillNova AI, ProjectNova, and StorySnap AI,
   each with live links
-- Certifications list with dates
+- Certifications list — click any certification to open a modal with the
+  certificate image and a short description
 - Contact form that emails submissions via FormSubmit
 - SEO-friendly structure: semantic HTML, meta description, Open Graph tags
 - Fully responsive layout for mobile and desktop
