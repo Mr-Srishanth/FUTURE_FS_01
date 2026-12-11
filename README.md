@@ -15,8 +15,8 @@ Deployed with GitHub Pages from this repository.
 - Hero section with name, role, and profile links (GitHub, LinkedIn, Email)
 - About section with background and current internships
 - Skills grouped by category (Languages, Frontend, Backend & Data, Tools)
-- Projects showcase — SkillNova AI, ProjectNova, StorySnap AI, and the
-  *Python Zero to Hero* book, each with live links
+- Projects showcase — SkillNova AI, ProjectNova, and StorySnap AI,
+  each with live links
 - Certifications list with dates
 - Contact form that emails submissions via FormSubmit
 - SEO-friendly structure: semantic HTML, meta description, Open Graph tags
