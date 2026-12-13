@@ -35,10 +35,10 @@ body {
 main,
 .site-header,
 .site-footer {
-  max-width: 880px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding-left: 24px;
-  padding-right: 24px;
+  padding-left: 40px;
+  padding-right: 40px;
 }
 
 a {
@@ -116,7 +116,7 @@ a:hover {
 
 .hero-intro {
   margin-top: 26px;
-  max-width: 560px;
+  max-width: 760px;
   font-size: 19px;
   color: #3d3a33;
 }
@@ -151,7 +151,7 @@ a:hover {
 }
 
 .section p {
-  max-width: 640px;
+  max-width: 860px;
   margin-bottom: 16px;
 }
 
@@ -337,7 +337,7 @@ a:hover {
 
 .contact-form {
   margin-top: 28px;
-  max-width: 560px;
+  max-width: 760px;
   display: grid;
   gap: 18px;
 }
@@ -412,6 +412,13 @@ a:hover {
 /* ---------- Small screens ---------- */
 
 @media (max-width: 640px) {
+  main,
+  .site-header,
+  .site-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
   .site-header {
     flex-direction: column;
     gap: 14px;
