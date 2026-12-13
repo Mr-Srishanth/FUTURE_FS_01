@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2849 >>
+stream
+BT
+/F2 22 Tf 1 0 0 1 48 800 Tm (Arrabola Srishanth) Tj
+/F1 11.5 Tf 1 0 0 1 48 772.5 Tm (CSE \(AI & ML\) Student | AI & Software Developer) Tj
+/F1 9.5 Tf 1 0 0 1 48 754.125 Tm (Hyderabad, Telangana  |  +91 9391919863  |  a.srishanth1733@gmail.com) Tj
+/F1 9.5 Tf 1 0 0 1 48 740.25 Tm (github.com/Mr-Srishanth  |  linkedin.com/in/arrabola-srishanth) Tj
+/F2 11 Tf 1 0 0 1 48 714.375 Tm (ABOUT) Tj
+/F1 10 Tf 1 0 0 1 48 694.625 Tm (Second-year Computer Science \(AI & ML\) student building AI-powered web applications) Tj
+/F1 10 Tf 1 0 0 1 48 680.125 Tm (end to end - from idea and interface to deployment - using modern web tools and AI APIs.) Tj
+/F2 11 Tf 1 0 0 1 48 655.625 Tm (EDUCATION) Tj
+/F2 10 Tf 1 0 0 1 48 635.875 Tm (B.Tech, Computer Science & Engineering \(AI & ML\)) Tj
+/F1 10 Tf 1 0 0 1 48 621.375 Tm (Vignan Institute of Technology and Science, Hyderabad \(2025-2029\)) Tj
+/F2 11 Tf 1 0 0 1 48 596.875 Tm (INTERNSHIPS) Tj
+/F1 10 Tf 1 0 0 1 48 577.125 Tm (AI Web Development Intern - InAmigos Foundation \(Dec 2026, Remote\)) Tj
+/F1 10 Tf 1 0 0 1 48 562.625 Tm (Full Stack Web Development Fellowship - Future Interns \(Dec 2026 - Jan 2027, Remote\)) Tj
+/F2 11 Tf 1 0 0 1 48 538.125 Tm (PROJECTS) Tj
+/F2 10 Tf 1 0 0 1 48 518.375 Tm (SkillNova AI - skillnovaai.vercel.app) Tj
+/F1 10 Tf 1 0 0 1 48 503.875 Tm (AI career-intelligence platform for students: skill-gap analysis, ATS resume checking,) Tj
+/F1 10 Tf 1 0 0 1 48 489.375 Tm (mock interviews, a project generator, a career simulator, and gamified learning.) Tj
+/F2 10 Tf 1 0 0 1 48 468.875 Tm (ProjectNova - projectnova-ai.vercel.app) Tj
+/F1 10 Tf 1 0 0 1 48 454.375 Tm (AI Project OS with an in-app IDE that helps students plan and build projects step by) Tj
+/F1 10 Tf 1 0 0 1 48 439.875 Tm (step. Built with React, TypeScript, Tailwind CSS, and Supabase.) Tj
+/F2 10 Tf 1 0 0 1 48 419.375 Tm (StorySnap AI - storysnap-ai.vercel.app) Tj
+/F1 10 Tf 1 0 0 1 48 404.875 Tm (AI storytelling web app that turns a photo and a prompt into a short, illustrated story.) Tj
+/F2 11 Tf 1 0 0 1 48 380.375 Tm (SKILLS) Tj
+/F1 10 Tf 1 0 0 1 48 360.625 Tm (Languages: Python, JavaScript, TypeScript, HTML, CSS) Tj
+/F1 10 Tf 1 0 0 1 48 346.125 Tm (Frontend: React, Tailwind CSS, Vite) Tj
+/F1 10 Tf 1 0 0 1 48 331.625 Tm (Backend & Data: Node.js, Supabase, REST APIs) Tj
+/F1 10 Tf 1 0 0 1 48 317.125 Tm (Tools: Git & GitHub, VS Code, Vercel, Lovable) Tj
+/F2 11 Tf 1 0 0 1 48 292.625 Tm (CERTIFICATIONS) Tj
+/F1 10 Tf 1 0 0 1 48 272.875 Tm (- The Joy of Computing using Python - NPTEL \(82%\), Nov 2026) Tj
+/F1 10 Tf 1 0 0 1 48 258.375 Tm (- Generative AI & Antigravity Workshop - SmartBridge, Dec 2026) Tj
+/F1 10 Tf 1 0 0 1 48 243.875 Tm (- VISTERA 2026 Hackathon - Oct 2026) Tj
+/F1 10 Tf 1 0 0 1 48 229.375 Tm (- HackVerse-2K26 - Aug 2026) Tj
+/F1 10 Tf 1 0 0 1 48 214.875 Tm (- VHACK 2.0 - Feb 2026) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003152 00000 n 
+0000003222 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3297
+%%EOF
