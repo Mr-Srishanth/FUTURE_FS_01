@@ -5,3 +5,10 @@ Live: https://mr-srishanth.github.io/FUTURE_FS_01/
 
 Design: editorial style (off-white/navy/cobalt).
 Built with React + TypeScript + Vite + Tailwind; built static output is committed at repo root for GitHub Pages.
+
+## Features
+- Editorial hero with S monogram favicon
+- Selected work with real project screenshots and live/GitHub links
+- Click-to-open certification images
+- Working contact form and resume download
+- Fully responsive mobile layout
