@@ -12,3 +12,4 @@ Built with React + TypeScript + Vite + Tailwind; built static output is committe
 - Click-to-open certification images
 - Working contact form and resume download
 - Fully responsive mobile layout
+- Deployed live with GitHub Pages
