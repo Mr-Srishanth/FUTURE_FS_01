@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mr-srishanth.github.io/FUTURE_FS_01/sitemap.xml

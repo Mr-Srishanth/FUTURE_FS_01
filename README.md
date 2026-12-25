@@ -13,3 +13,7 @@ Built with React + TypeScript + Vite + Tailwind; built static output is committe
 - Working contact form and resume download
 - Fully responsive mobile layout
 - Deployed live with GitHub Pages
+
+## Discoverability
+- `robots.txt` allows search engines to crawl the site and points them to the sitemap.
+- `sitemap.xml` lists the live portfolio URL so search engines can find and index it.
